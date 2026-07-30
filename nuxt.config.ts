@@ -108,6 +108,12 @@ export default defineNuxtConfig({
         name: "Türkçe",
       },
       {
+        code: "uk",
+        language: "uk-UA",
+        file: "uk.json",
+        name: "Українська",
+      },
+      {
         code: "zh-CN",
         language: "zh-CN",
         file: "zh-CN.json",
