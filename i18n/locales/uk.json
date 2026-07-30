@@ -1,0 +1,26 @@
+{
+  "index": {
+    "seo": {
+      "title": "LocalSend Web",
+      "description": "Обмін файлами між вашим браузером та іншими пристроями, що працюють з LocalSend."
+    },
+    "connecting": "З’єднання...",
+    "webCryptoNotSupported": "Ваш браузер не може запустити LocalSend: необхідна підтримка Web Crypto API.",
+    "empty": {
+      "title": "Відкрийте LocalSend на іншому пристрої.",
+      "deviceHint": "Відкрийте цей веб-сайт в іншому браузері, або запустіть додаток (версії 1.18.0 чи вище).",
+      "lanHint": "Відображаються лише пристрої в одній мережі."
+    },
+    "you": "Ви:",
+    "pin": {
+      "label": "PIN: ",
+      "none": "відсутньо"
+    },
+    "enterAlias": "Введіть ім’я",
+    "enterPin": "Введіть PIN",
+    "progress": {
+      "titleSending": "Надсилання файлів...",
+      "titleReceiving": "Отримання файлів..."
+    }
+  }
+}
